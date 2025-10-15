@@ -1,0 +1,45 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Computer Vision & ML
+mediapipe==0.10.8
+opencv-python==4.8.1.78
+numpy==1.24.3
+pillow==10.1.0
+
+# ML Frameworks (CPU-optimized)
+tensorflow==2.15.0
+# Optional: tensorflow-lite==2.15.0  # Uncomment for TFLite support
+# Optional: onnxruntime==1.16.3      # Uncomment for ONNX support
+
+# Text-to-Speech
+pyttsx3==2.90
+# Windows: pywin32==306  # Uncomment on Windows
+# Linux: espeak or festival required (system package)
+
+# Configuration & Utilities
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# HTTP client for optional LLM calls
+httpx==0.25.2
+anthropic==0.7.8
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Streamlit Frontend
+streamlit==1.29.0
+streamlit-webrtc==0.47.1
+websocket-client==1.6.4
+av==10.0.0
+requests==2.31.0

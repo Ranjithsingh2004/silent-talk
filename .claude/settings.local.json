@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(uvicorn:*)",
+      "Bash(curl:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(streamlit run:*)",
+      "Bash(timeout 10 tail -f /dev/null)",
+      "Bash(timeout 5 tail -f /dev/null)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
